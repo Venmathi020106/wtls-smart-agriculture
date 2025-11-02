@@ -1,0 +1,26 @@
+WTLS-Enabled Smart Agriculture Data Security System
+
+Objective:
+To secure smart farming data using WTLS-like encryption for safe communication between IoT devices.
+
+Software Used:
+Python, Cryptography library.
+
+Algorithm:
+
+Generate a secret key
+
+Create sample sensor data
+
+Encrypt the data
+
+Decrypt the data at the receiver end
+
+Output:
+Shows encrypted and decrypted data in the console.
+
+Result:
+Secure data transmission was achieved using WTLS-like encryption.
+
+Conclusion:
+This system demonstrates how lightweight encryption can protect smart farming IoT data from unauthorized access.
